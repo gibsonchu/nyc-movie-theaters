@@ -30,8 +30,9 @@ export function ExploreSection() {
     <section className={styles.wrap} id="explore-the-map">
       <div className={section.inner}>
         <p className={section.articleText}>
-          AMC Kips Bay is announced to be closing at the end of this year 2026, with the property purchased by NYU
-          Langone in 2025. Originally designed by David Rockwell, a Loews architect, this 15-screen, 3,000 seat
+          AMC Kips Bay is scheduled to close after January 3, 2027, unless efforts to preserve the cinema succeed.
+          The surrounding property is under contract for acquisition by NYU Langone. Originally designed by David
+          Rockwell, a Loews architect, this 15-screen, 3,000 seat
           megaplex opened up back on May 14, 1999 as the Loews Kips Bay Theatre, before AMC took over, also adding
           indie films to its lineup.
         </p>

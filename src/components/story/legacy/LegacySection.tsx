@@ -8,12 +8,11 @@ export function LegacySection() {
       <section className={section.section} id="how-long-they-lasted" style={{ paddingTop: 24 }}>
         <div className={section.inner}>
           <p className={section.articleText}>
-            Most movie theaters had a good run, with many of them lasting between twenty to forty years.
+            Most movie theaters had a good run, with about a third of them lasting between twenty and forty years.
           </p>
           <p className={section.articleText}>
-            One may consider the LeFrak theater at the American Museum of Natural History to be the oldest, as
-            it&rsquo;s been showing films in its auditorium for over 137 years, although it was originally built as
-            a lecture hall back in 1889. The distinction of the city&rsquo;s oldest surviving purpose-built movie
+            The LeFrak Theater at the American Museum of Natural History is housed in a lecture hall that dates to
+            around 1900, and it has been showing IMAX films since 1982. The distinction of the city&rsquo;s oldest surviving purpose-built movie
             theater still in operation belongs to Brooklyn&rsquo;s Alpine Cinema, which opened as a 2,200-seat
             Loew&rsquo;s theater in 1921 and has been showing movies for more than a century.
           </p>
@@ -21,9 +20,9 @@ export function LegacySection() {
         <div className={section.wide} style={{ marginTop: 32 }}>
           <LifespanHistogram />
           <p className={`${section.caption} ${section.fullWidth}`}>
-            This chart excludes theaters confirmed closed with no recorded closing year, and a handful with a
-            same-year open/close (measured in whole years from the source data, so a theater that opened and closed
-            within one calendar year shows near zero rather than a true zero).
+            This chart excludes theaters confirmed closed with no recorded closing year. Lifespans are measured in
+            whole years from the source data, so a theater that opened and closed within one calendar year shows as
+            zero.
           </p>
         </div>
       </section>
@@ -31,8 +30,8 @@ export function LegacySection() {
       <section className={section.section} id="what-replaced-them" style={{ paddingTop: 12, paddingBottom: 16 }}>
         <div className={section.inner}>
           <p className={section.lede}>
-            For the theaters that closed, a majority of them were turned into amenity or shops, with most as regular
-            buildings for residential or office use.
+            For the theaters that closed, retail is by far the most common use today, followed by religious spaces.
+            Relatively few became housing or offices.
           </p>
         </div>
         <div className={section.wide}>
@@ -50,7 +49,7 @@ export function LegacySection() {
             the area where they lived, with mainstay cinema hubs increasing that up to 70%.
           </p>
           <p className={section.articleText}>
-            Researchers estimated that these venues generated at least £600,000 in additional social value per
+            Researchers estimated that the cinemas they studied generated at least £600,000 in additional social value per
             cinema each year, beyond the money generated through tickets, concessions, memberships, and other
             sales.<sup>1</sup>
           </p>
@@ -81,7 +80,7 @@ export function LegacySection() {
               >
                 <em>Measuring the Economic Value of Cinema Venues</em>
               </a>{" "}
-              (2023).
+              (2023). The shopping figure is based on a narrower group of respondents than the dining figure.
             </li>
             <li>
               Regional Screen Scotland, <em>The Economic and Social Value of Local Cinema</em> (2016).

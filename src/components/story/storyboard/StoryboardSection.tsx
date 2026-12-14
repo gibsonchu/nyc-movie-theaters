@@ -14,11 +14,12 @@ interface Step {
 }
 
 export function StoryboardSection() {
-  const { peakTotal, openingPeakDecade } = useMemo(() => {
+  const { peakTotal, peakConfirmed, openingPeakDecade } = useMemo(() => {
     const active = activeCountsByYear(theaters);
     const peak = active.reduce((max, y) => (y.confirmed + y.uncertain > max.confirmed + max.uncertain ? y : max));
     return {
       peakTotal: peak.confirmed + peak.uncertain,
+      peakConfirmed: peak.confirmed,
       openingPeakDecade: peakDecade(openingsByDecade(theaters))?.decade,
     };
   }, []);
@@ -37,8 +38,8 @@ export function StoryboardSection() {
       text: (
         <>
           <p>
-            Near the peak of this time, around the 1940s, over {peakTotal.toLocaleString()} theaters were operating
-            across the boroughs.
+            Near the peak of this time, around the 1940s, as many as {peakTotal.toLocaleString()} theaters were
+            operating across the boroughs, with {peakConfirmed.toLocaleString()} confirmed open.
           </p>
           <p>
             Nationally, moviegoing reached its postwar peak in {US_MOVIE_INDUSTRY_PEAK_1946.year}. An estimated{" "}
@@ -61,12 +62,20 @@ export function StoryboardSection() {
             </li>
             <li>
               &ldquo;Moviegoers Speak Up,&rdquo; <em>Los Angeles Times</em>, January 3, 2006, citing Motion Picture
-              Association of America historical admissions data. Inflation adjustment based on the U.S. Consumer
-              Price Index.
+              Association of America historical admissions data. Present-day dollar amounts are CPI conversions using
+              the{" "}
+              <a href="https://www.bls.gov/data/inflation_calculator.htm" target="_blank" rel="noreferrer">
+                U.S. Bureau of Labor Statistics CPI inflation calculator
+              </a>
+              .
             </li>
             <li>
-              Carter et al., <em>Historical Statistics of the United States</em>, Table Dh388&ndash;391. Inflation
-              adjustment based on the U.S. Consumer Price Index.
+              Carter et al., <em>Historical Statistics of the United States</em>, Table Dh388&ndash;391. Present-day
+              dollar amounts are CPI conversions using the{" "}
+              <a href="https://www.bls.gov/data/inflation_calculator.htm" target="_blank" rel="noreferrer">
+                U.S. Bureau of Labor Statistics CPI inflation calculator
+              </a>
+              .
             </li>
           </ol>
         </>

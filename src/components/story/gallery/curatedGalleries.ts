@@ -22,7 +22,7 @@ function findById(id: string) {
 //    film history — the Roxy was demolished in 1960. Corrected here.
 //  - "Astor Plaza": the only CSV record matching that name/alias tracks the
 //    building's 2005-on incarnation as a live-event venue (Nokia Theatre,
-//    Playstation Theater...), not the 1972-97 Loews Astor Plaza movie era
+//    Playstation Theater...), not the 1974-2004 Loews Astor Plaza movie era
 //    the name usually refers to. That era isn't in the dataset at all, so
 //    this entry is filled in from public record and flagged.
 //  - Paris Theatre: not in the CSV at all. Filled in from public record.
@@ -35,7 +35,7 @@ export const CLOSED_THEATERS_GALLERY: GalleryItem[] = [
     name: "Roxy Theatre",
     years: "1927–1960",
     description:
-      "Once billed as the “Cathedral of the Motion Picture” and, at 5,920 seats, the largest movie theater in the world. Demolished in 1960 for an office tower.",
+      "Once billed as the “Cathedral of the Motion Picture” and, at 5,920 seats, among the largest movie theaters in the world. Demolished in 1960 for an office tower.",
     image: "/roxy.jpg",
   },
   {
@@ -46,22 +46,22 @@ export const CLOSED_THEATERS_GALLERY: GalleryItem[] = [
   },
   {
     name: "Loews Astor Plaza",
-    years: "1972–1997",
+    years: "1974–2004",
     description:
-      "A single-screen giant beneath the W.R. Grace Building on 44th Street. Closed as a cinema in the late 1990s and later gutted for a live-event venue (Nokia Theatre, then Playstation Theater).",
+      "A single-screen giant beneath the W.R. Grace Building on 44th Street. Closed as a cinema in 2004 and later gutted for a live-event venue (Nokia Theatre, then Playstation Theater).",
     image: "/loews-astor.jpg",
   },
   {
     name: "Astor Theatre",
     years: "1906–1972",
-    description: "A Times Square movie palace at Broadway and 45th Street, one of the district's earliest.",
+    description: "Opened in 1906 as a legitimate theater at Broadway and 45th Street, and became a Times Square movie palace around 1925.",
     image: findById("518").image,
   },
   {
     name: "Sunshine Cinema",
     years: "2001–2018",
     description:
-      "The building opened in 1916 as a Yiddish vaudeville house and later served as a church for decades before Landmark reopened it as a five-screen art-house cinema in 2001.",
+      "The building dates to about 1917, replacing the Houston Hippodrome, a Yiddish vaudeville house from around 1909. It later served as a church for decades before Landmark reopened it as a five-screen art-house cinema in 2001.",
     image: findById("1907").image,
   },
   {
@@ -76,7 +76,7 @@ export const SURVIVING_THEATERS_GALLERY: GalleryItem[] = [
   {
     name: "United Palace",
     years: "1930–present",
-    description: "The last and largest of Loew's five “Wonder Theatres,” now a Washington Heights arts and event space.",
+    description: "The last completed of Loew's five “Wonder Theatres,” now a Washington Heights arts and event space.",
     image: findById("44").image,
   },
   {
@@ -100,7 +100,7 @@ export const SURVIVING_THEATERS_GALLERY: GalleryItem[] = [
   {
     name: "AMC Empire 25",
     years: "1912–present",
-    description: "A former burlesque house on 42nd Street, moved and rebuilt as part of Times Square's 1990s redevelopment.",
+    description: "A former burlesque house on 42nd Street, moved and rebuilt around 2000 as part of Times Square's redevelopment.",
     image: findById("255").image,
   },
   {

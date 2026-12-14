@@ -29,8 +29,8 @@ export function PersonalIntro() {
           more shared spaces to hang out with friends in real life over online social media.
         </p>
         <p>
-          I recently got a chance to eat at Phoenix Palace, a new restaurant that took design inspiration from Music
-          Palace, Chinatown&rsquo;s last remaining movie theater, installing a ticketing booth out front. Music
+          I recently got a chance to eat at Phoenix Palace, a new restaurant that, according to Eater, took design
+          inspiration from Music Palace, Chinatown&rsquo;s last remaining movie theater, installing a ticketing booth out front. Music
           Palace closed in 2000, replaced by a chain hotel. I chatted with one of the hosts and co-owners of the
           space, and he mentioned coming to this theater a lot as a kid, a cultural institution, and he was sad to
           see it go.
@@ -42,8 +42,8 @@ export function PersonalIntro() {
             rel="noreferrer"
           >
             AMC Kips Bay also announced that they would be closing
-          </a>{" "}
-          at the end of 2026. For me, this theater was always a bit out of the way &mdash; I used to live on the UWS
+          </a>
+          . For me, this theater was always a bit out of the way &mdash; I used to live on the UWS
           and now down in Fort Greene &mdash; but I could always count on grabbing a last minute spot there for films
           nearing the end of their run in the theaters. Community members are trying to rally and save the screens,
           and it will be sad to see it also go.
