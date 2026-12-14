@@ -64,3 +64,10 @@
   height: 10px;
   flex: 0 0 auto;
 }
+
+@media print {
+  .wrap {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

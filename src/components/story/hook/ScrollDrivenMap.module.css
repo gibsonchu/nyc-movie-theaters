@@ -55,7 +55,13 @@
 
   .sticky {
     position: static;
-    height: 380px;
+    /* This map is designed to fill a full-viewport 100vh on screen, which is
+       nothing like a printed page's shape. Match the other two maps' proven
+       16:10 aspect instead of an arbitrary fixed height, so NYC (and the
+       theater dots) end up framed near-center rather than pushed to a
+       corner. */
+    height: auto;
+    aspect-ratio: 16 / 10;
     break-inside: avoid;
     page-break-inside: avoid;
   }
