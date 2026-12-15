@@ -8,7 +8,7 @@ import type { Theater } from "@/types/theater";
 import { getActiveZoningDataset } from "@/data/zoning";
 import { useTimeline } from "@/state/TimelineContext";
 import { theatersToFeatureCollection } from "@/lib/theater-geo";
-import { circleColorExpression, circleOpacityExpression, circleRadiusExpression } from "@/lib/map-expressions";
+import { circleColorExpression, circleRadiusExpression, circleSortKeyExpression } from "@/lib/map-expressions";
 import { buildTheaterFilter } from "@/lib/theater-filter";
 import { DEFAULT_ZOOM, MAX_ZOOM, MIN_ZOOM, MAP_STYLE_URL, NYC_CENTER, NYC_MAX_BOUNDS } from "@/lib/map-config";
 import { ZONING_CATEGORY_COLORS } from "@/types/zoning";
@@ -99,16 +99,14 @@ export function MapCanvas() {
         type: "circle",
         source: "theaters",
         filter: buildTheaterFilter(year),
+        layout: { "circle-sort-key": circleSortKeyExpression(year) },
         paint: {
           "circle-color": circleColorExpression(year),
           "circle-radius": circleRadiusExpression(year),
-          "circle-opacity": circleOpacityExpression(year),
           "circle-stroke-color": "#ffffff",
           "circle-stroke-width": 1.2,
-          "circle-stroke-opacity": circleOpacityExpression(year),
           "circle-radius-transition": { duration: 260 },
-          "circle-opacity-transition": { duration: 400 },
-          "circle-stroke-opacity-transition": { duration: 400 },
+          "circle-color-transition": { duration: 200 },
         },
       });
 
@@ -171,8 +169,7 @@ export function MapCanvas() {
     if (!instance || !ready) return;
     instance.setPaintProperty("theater-points", "circle-color", circleColorExpression(year));
     instance.setPaintProperty("theater-points", "circle-radius", circleRadiusExpression(year));
-    instance.setPaintProperty("theater-points", "circle-opacity", circleOpacityExpression(year));
-    instance.setPaintProperty("theater-points", "circle-stroke-opacity", circleOpacityExpression(year));
+    instance.setLayoutProperty("theater-points", "circle-sort-key", circleSortKeyExpression(year));
     instance.setFilter("theater-points", buildTheaterFilter(year));
     setHover(null);
   }, [year, ready]);
